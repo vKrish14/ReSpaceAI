@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    html,body{margin:0;background:#f7f6f2;color:#28332e;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+    .wrap{padding:8px}.help{font-size:13px;margin:0 0 8px;color:#465a4b;font-weight:600}
+    .frame{position:relative;width:100%;overflow:hidden;background:#e7e3da;border-radius:12px}
+    canvas{display:block;width:100%;height:auto;touch-action:none;cursor:crosshair}
+  </style>
+</head>
+<body>
+<div class="wrap"><p class="help" id="help">Drag the four proposed corners, or click the photo to add corners in order.</p><div class="frame"><canvas id="image"></canvas></div></div>
+<script>
+const canvas=document.getElementById('image'),ctx=canvas.getContext('2d'),help=document.getElementById('help');
+let args={},points=[],drag=-1,image=new Image(),sent='',instanceKey='';
+const names=['South-west','South-east','North-east','North-west'];
+function send(){const data=JSON.stringify({points});if(data!==sent){sent=data;window.parent.postMessage({isStreamlitMessage:true,type:'streamlit:setComponentValue',value:{points},dataType:'json'},'*')}}
+function paint(){if(!image.complete||!image.naturalWidth)return;const max=Math.max(1,Math.min(900,window.innerWidth-24));const scale=Math.min(1,max/image.naturalWidth);canvas.width=Math.round(image.naturalWidth*scale);canvas.height=Math.round(image.naturalHeight*scale);ctx.clearRect(0,0,canvas.width,canvas.height);ctx.drawImage(image,0,0,canvas.width,canvas.height);if(points.length>1){ctx.beginPath();ctx.moveTo(points[0][0]*canvas.width,points[0][1]*canvas.height);for(const p of points.slice(1))ctx.lineTo(p[0]*canvas.width,p[1]*canvas.height);if(points.length===4)ctx.closePath();ctx.strokeStyle='#f6ad49';ctx.lineWidth=3;ctx.stroke();if(points.length===4){ctx.fillStyle='rgba(246,173,73,.12)';ctx.fill()}}points.forEach((p,i)=>{const x=p[0]*canvas.width,y=p[1]*canvas.height;ctx.beginPath();ctx.arc(x,y,9,0,Math.PI*2);ctx.fillStyle='#263b31';ctx.fill();ctx.lineWidth=2;ctx.strokeStyle='#fff';ctx.stroke();ctx.font='bold 12px system-ui';ctx.fillStyle='#fff';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(String(i+1),x,y)});help.textContent=points.length<4?`Click to place ${names[points.length]||'a floor corner'} (${points.length}/4), or drag an existing marker.`:'Drag the numbered markers: 1 SW · 2 SE · 3 NE · 4 NW. Save only when the outline follows the visible floor boundary.'}
+function position(e){const r=canvas.getBoundingClientRect();return [(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height]}
+canvas.addEventListener('pointerdown',e=>{const p=position(e),r=18/Math.max(1,canvas.clientWidth);drag=points.findIndex(q=>Math.hypot(q[0]-p[0],q[1]-p[1])<r);if(drag<0&&points.length<4){points.push(p);drag=points.length-1;send();paint()}canvas.setPointerCapture(e.pointerId)});
+canvas.addEventListener('pointermove',e=>{if(drag<0)return;points[drag]=position(e);paint()});canvas.addEventListener('pointerup',()=>{if(drag>=0)send();drag=-1});
+function receive(event){const d=event.data;if(!d||d.type!=='streamlit:render')return;args=d.args||{};const reset=args.photoKey!==instanceKey;if(args.image!==image.src){image=new Image();image.onload=paint;image.src=args.image}if(reset){instanceKey=args.photoKey;const incoming=args.default&&args.default.points;points=Array.isArray(incoming)?incoming.map(p=>[Math.max(0,Math.min(1,+p[0])),Math.max(0,Math.min(1,+p[1]))]).slice(0,4):[];sent=''}paint()}
+window.addEventListener('message',receive);window.parent.postMessage({isStreamlitMessage:true,type:'streamlit:componentReady',apiVersion:1},'*');window.parent.postMessage({isStreamlitMessage:true,type:'streamlit:setFrameHeight',height:Math.min(650,window.innerHeight)},'*');
+</script>
+</body>
+</html>

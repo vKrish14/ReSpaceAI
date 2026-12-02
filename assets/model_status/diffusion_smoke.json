@@ -1,0 +1,68 @@
+{
+  "success": true,
+  "device": "CPU",
+  "image_size": [
+    64,
+    64
+  ],
+  "steps": 1,
+  "input": "synthetic 64x64 image and mask; no user room data",
+  "signature": {
+    "files": {
+      "model_index.json": {
+        "size": 548,
+        "mtime_ns": 1795533850318090900
+      },
+      "scheduler/scheduler_config.json": {
+        "size": 313,
+        "mtime_ns": 1795533850192019900
+      },
+      "feature_extractor/preprocessor_config.json": {
+        "size": 342,
+        "mtime_ns": 1795533850318090900
+      },
+      "text_encoder/config.json": {
+        "size": 617,
+        "mtime_ns": 1795533850316093600
+      },
+      "text_encoder/model.fp16.safetensors": {
+        "size": 246144864,
+        "mtime_ns": 1795534405437018700
+      },
+      "tokenizer/merges.txt": {
+        "size": 524619,
+        "mtime_ns": 1795533850398679400
+      },
+      "tokenizer/vocab.json": {
+        "size": 1059962,
+        "mtime_ns": 1795533850888101000
+      },
+      "tokenizer/tokenizer_config.json": {
+        "size": 806,
+        "mtime_ns": 1795533850318090900
+      },
+      "unet/config.json": {
+        "size": 748,
+        "mtime_ns": 1795533850754825100
+      },
+      "unet/diffusion_pytorch_model.fp16.safetensors": {
+        "size": 1719154104,
+        "mtime_ns": 1795535850004279100
+      },
+      "vae/config.json": {
+        "size": 552,
+        "mtime_ns": 1795533850782350300
+      },
+      "vae/diffusion_pytorch_model.fp16.safetensors": {
+        "size": 167335342,
+        "mtime_ns": 1795534279381976500
+      }
+    },
+    "dependencies": {
+      "torch": "2.6.0",
+      "diffusers": "0.43.0",
+      "accelerate": "1.16.0"
+    }
+  },
+  "verified_at": "2026-11-24T16:05:29+00:00"
+}

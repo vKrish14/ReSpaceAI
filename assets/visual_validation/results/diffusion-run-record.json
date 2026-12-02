@@ -1,0 +1,70 @@
+{
+  "model": "local Stable Diffusion 1.5 inpainting checkpoint (FP16 safetensors; CPU float32 inference)",
+  "weights_path": "F:\\ReSpaceAI\\ai_models\\diffusion",
+  "device": "CPU",
+  "torch": "2.6.0+cpu",
+  "diffusers": "0.43.0",
+  "load_seconds": 3.8,
+  "cuda_available": false,
+  "memory_after_inference": {
+    "working_set_bytes": 4720103424,
+    "peak_working_set_bytes": 5625143296
+  },
+  "runs": [
+    {
+      "task": "renovation-ladder-removal",
+      "input_path": "F:\\ReSpaceAI\\assets\\visual_validation\\pexels-renovation-9908376.jpg",
+      "input_dimensions_px": [
+        3000,
+        2250
+      ],
+      "inference_canvas_px": [
+        512,
+        512
+      ],
+      "output_path": "F:\\ReSpaceAI\\assets\\visual_validation\\results\\renovation-ladder-removal-inpaint.jpg",
+      "mask_path": "F:\\ReSpaceAI\\assets\\visual_validation\\results\\renovation-ladder-removal-mask.png",
+      "comparison_path": "F:\\ReSpaceAI\\assets\\visual_validation\\results\\renovation-ladder-removal-comparison.jpg",
+      "steps": 12,
+      "seed": 8146320,
+      "runtime_seconds": 77.93,
+      "device": "CPU",
+      "changed_pixels_percent": 6.08,
+      "quality_review": "Rejected: the inpaint leaves a visible ghost outline of the ladder; this is not a successful clutter removal.",
+      "output_dimensions_px": [
+        3000,
+        2250
+      ],
+      "output_mode": "RGB"
+    },
+    {
+      "task": "empty-room-floor-refinement",
+      "input_path": "F:\\ReSpaceAI\\assets\\visual_validation\\pexels-8146320.jpg",
+      "input_dimensions_px": [
+        4000,
+        2670
+      ],
+      "inference_canvas_px": [
+        512,
+        512
+      ],
+      "output_path": "F:\\ReSpaceAI\\assets\\visual_validation\\results\\empty-room-floor-refinement-inpaint.jpg",
+      "mask_path": "F:\\ReSpaceAI\\assets\\visual_validation\\results\\empty-room-floor-refinement-mask.png",
+      "comparison_path": "F:\\ReSpaceAI\\assets\\visual_validation\\results\\empty-room-floor-refinement-comparison.jpg",
+      "steps": 12,
+      "seed": 8146321,
+      "runtime_seconds": 78.35,
+      "device": "CPU",
+      "changed_pixels_percent": 13.07,
+      "quality_review": "Visually acceptable localized floor continuation only; not a room transformation.",
+      "output_dimensions_px": [
+        4000,
+        2670
+      ],
+      "output_mode": "RGB"
+    }
+  ],
+  "caveat": "Image-editing trials only. No furniture layout was applied because no candidate passed automatic floor calibration.",
+  "verified_at": "2026-11-24T16:43:31+00:00",
+  "memory_measurement": "Windows process working set after both inference passes; peak working set is the process high-water mark."
+}

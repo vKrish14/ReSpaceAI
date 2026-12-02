@@ -1,0 +1,5 @@
+streamlit>=1.40
+Pillow>=10
+pydantic>=2
+numpy>=1.26
+requests>=2.31

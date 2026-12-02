@@ -1,0 +1,341 @@
+{
+  "validation_project": {
+    "id": "ecb78cf3-a51d-4815-ba4d-65dd9b9c07c7",
+    "name": "Visual validation · Pexels 7027999",
+    "input_measurements_m": [
+      4.8,
+      3.8,
+      2.7
+    ],
+    "measurement_provenance": "Assumed test inputs only; not measured from the photograph and not provided by the photographer."
+  },
+  "selection_result": "No candidate satisfied the supported four-corner and frame-clipping gates. No calibration or geometry-based furniture composite was saved.",
+  "candidates": [
+    {
+      "file": "calibration-room-pexels-7027999.jpg",
+      "source": {
+        "title": "Empty Room with Wooden Flooring and Doors",
+        "photographer": "Curtis Adams",
+        "source_page": "https://www.pexels.com/photo/empty-room-with-wooden-flooring-and-doors-7027999/",
+        "source_image": "https://images.pexels.com/photos/7027999/pexels-photo-7027999.jpeg?cs=srgb&dl=pexels-curtis-adams-1694007-7027999.jpg&fm=jpg",
+        "license_name": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "license_summary": "Free to use and modify; attribution not required, credit appreciated.",
+        "content_type": "image/jpeg",
+        "downloaded_at": "2026-11-24T16:21:38+00:00",
+        "file": "F:\\ReSpaceAI\\assets\\visual_validation\\calibration-room-pexels-7027999.jpg",
+        "sha256": "197b5c353b651ca6c2e3bc9e8c01cb58baefd755c6afff8b53aff904cf8a545f",
+        "bytes": 2020388
+      },
+      "evidence": {
+        "segmentation": "real SegFormer B0 + MiDaS CPU inference",
+        "floor_coverage_percent": 32.56,
+        "depth_floor_wall_separation_relative": 0.3176,
+        "boundary_support": [
+          1.0,
+          1.0,
+          0.562,
+          0.925
+        ],
+        "corners_at_image_frame": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "result": "rejected: proposed boundary edge only 56.2% supported"
+      },
+      "calibration_overlay": "F:\\ReSpaceAI\\assets\\masks\\ecb78cf3-a51d-4815-ba4d-65dd9b9c07c7\\floor_calibration_197b5c353b65.jpg"
+    },
+    {
+      "file": "pexels-8146320.jpg",
+      "source": {
+        "source_page": "https://www.pexels.com/photo/brown-wooden-floor-in-the-room-8146320/",
+        "direct_image_url": "https://images.pexels.com/photos/8146320/pexels-photo-8146320.jpeg?auto=compress&cs=tinysrgb&w=4000",
+        "license": "Pexels License (free use)",
+        "downloaded_bytes": 609031,
+        "sha256": "eb87bdcd2e0bd4c1c85388e80cde2661c838aee108510c97c2161938b1baae3e",
+        "status": "evaluated · rejected by floor-edge support and image-frame clipping checks"
+      },
+      "evidence": {
+        "segmentation": "real SegFormer B0 CPU inference",
+        "floor_coverage_percent": 18.04,
+        "boundary_support": [
+          1.0,
+          0.65,
+          1.0,
+          1.0
+        ],
+        "corners_at_image_frame": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "result": "rejected: one edge weakly supported and near corners cropped"
+      },
+      "calibration_overlay": null
+    },
+    {
+      "file": "pexels-13702811.jpg",
+      "source": {
+        "source_page": "https://www.pexels.com/photo/a-big-empty-room-with-wooden-flooring-13702811/",
+        "direct_image_url": "https://images.pexels.com/photos/13702811/pexels-photo-13702811.jpeg?auto=compress&cs=tinysrgb&w=4000",
+        "license": "Pexels License (free use)",
+        "downloaded_bytes": 380678,
+        "sha256": "b10da0f2bac66119f823755b3cbc607253a1bb25408b037812b4637d6793156a",
+        "status": "evaluated · rejected because all estimated room corners touch the image frame"
+      },
+      "evidence": {
+        "segmentation": "real SegFormer B0 CPU inference",
+        "floor_coverage_percent": 37.99,
+        "boundary_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "corners_at_image_frame": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "result": "rejected: all estimated corners touch image frame"
+      },
+      "calibration_overlay": null
+    },
+    {
+      "file": "F:\\ReSpaceAI\\assets\\visual_validation\\empty-room-apartment-riverside-commons-cc-by-sa-3.0.jpg",
+      "source": {
+        "title": "Empty room in apartment",
+        "author": "Aismallard (Wikimedia Commons)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Empty_room_in_apartment.jpg",
+        "source_image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Empty_room_in_apartment.jpg",
+        "license_name": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Aismallard, Wikimedia Commons, CC BY-SA 3.0; indicate changes and share derivative under same or compatible license.",
+        "downloaded_at": "2026-11-24T16:23:44+00:00",
+        "file": "F:\\ReSpaceAI\\assets\\visual_validation\\empty-room-apartment-riverside-commons-cc-by-sa-3.0.jpg",
+        "bytes": 825665,
+        "content_type": "image/jpeg",
+        "sha256": "b97b65139f63c48135b78e229e564020b5694cdbda080de050ea1340bcdd3ae2"
+      },
+      "analysis_inputs": {
+        "room_dimensions_m": [
+          5.0,
+          4.0
+        ],
+        "measurement_provenance": "Assumed test values used only to exercise calibration; not measured from the photograph."
+      },
+      "evidence": {
+        "segmentation": "actual local SegFormer B0 + relative-depth-assisted calibration pipeline",
+        "status": "Calibration unavailable",
+        "floor_coverage_percent": 22.12,
+        "boundary_support": [
+          1.0,
+          1.0,
+          0.087,
+          0.637
+        ],
+        "corners_at_image_frame": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "reason": "One or more proposed boundaries are not supported by the segmented floor region."
+      },
+      "result": "rejected: no accepted four-corner calibration",
+      "calibration_overlay": "F:\\ReSpaceAI\\assets\\visual_validation\\results\\calibration-overlay-commons-riverside.jpg"
+    },
+    {
+      "file": "F:\\ReSpaceAI\\assets\\visual_validation\\empty-apartment-corner-windows-commons-cc-by-sa-3.0.jpg",
+      "source": {
+        "title": "Empty apartment room with corner windows",
+        "author": "Aismallard (Wikimedia Commons)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Empty_apartment_room_with_corner_windows.jpg",
+        "source_image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Empty_apartment_room_with_corner_windows.jpg",
+        "license_name": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Aismallard, Wikimedia Commons, CC BY-SA 3.0; changes, if distributed, must be indicated and shared under same or compatible license.",
+        "downloaded_at": "2026-11-24T16:22:56+00:00",
+        "file": "F:\\ReSpaceAI\\assets\\visual_validation\\empty-apartment-corner-windows-commons-cc-by-sa-3.0.jpg",
+        "bytes": 640075,
+        "content_type": "image/jpeg",
+        "sha256": "04b2a6893a16ee7f7c42bb0e9fd101f7db71b6723088be51ec656e9875c9fa64"
+      },
+      "analysis_inputs": {
+        "room_dimensions_m": [
+          5.0,
+          4.0
+        ],
+        "measurement_provenance": "Assumed test values used only to exercise calibration; not measured from the photograph."
+      },
+      "evidence": {
+        "segmentation": "actual local SegFormer B0 + relative-depth-assisted calibration pipeline",
+        "status": "Calibration unavailable",
+        "floor_coverage_percent": 25.36,
+        "boundary_support": [
+          1.0,
+          1.0,
+          0.7,
+          1.0
+        ],
+        "corners_at_image_frame": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "reason": "One or more proposed boundaries are not supported by the segmented floor region."
+      },
+      "result": "rejected: no accepted four-corner calibration",
+      "calibration_overlay": "F:\\ReSpaceAI\\assets\\visual_validation\\results\\calibration-overlay-commons-corner-windows.jpg"
+    },
+    {
+      "file": "F:\\ReSpaceAI\\assets\\visual_validation\\pexels-4529503.jpg",
+      "source": {
+        "id": "pexels-4529503",
+        "title": "An Interior of a Room in a House",
+        "photographer": "Curtis Adams",
+        "page": "https://www.pexels.com/photo/an-interior-of-a-room-in-a-house-4529503/",
+        "image": "https://images.pexels.com/photos/4529503/pexels-photo-4529503.jpeg?cs=srgb&dl=pexels-curtis-adams-1694007-4529503.jpg&fm=jpg",
+        "file": "F:\\ReSpaceAI\\assets\\visual_validation\\pexels-4529503.jpg",
+        "license_name": "Pexels License",
+        "license_page": "https://www.pexels.com/license/",
+        "downloaded_at": "2026-11-24T18:55:09+00:00",
+        "content_type": "image/jpeg",
+        "image_size": [
+          5000,
+          3333
+        ],
+        "bytes": 2292790,
+        "sha256": "35ed2b6221aaf74ab242a3daaad8ac41f3233f6f568348c8257fc8d398b6cf49"
+      },
+      "analysis_inputs": {
+        "room_dimensions_m": [
+          5.0,
+          4.0
+        ],
+        "measurement_provenance": "Assumed test values used only to exercise calibration; not measured from the photograph."
+      },
+      "evidence": {
+        "segmentation": "actual local SegFormer B0 + relative-depth-assisted calibration pipeline",
+        "status": "Calibration unavailable",
+        "floor_coverage_percent": 37.0,
+        "boundary_support": [
+          1.0,
+          1.0,
+          0.875,
+          1.0
+        ],
+        "corners_at_image_frame": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "reason": "The visible floor is cropped by the photograph; the missing room corners cannot be inferred from this image."
+      },
+      "result": "rejected: no accepted four-corner calibration",
+      "calibration_overlay": "F:\\ReSpaceAI\\assets\\visual_validation\\results\\calibration-overlay-pexels-4529503.jpg"
+    },
+    {
+      "file": "F:\\ReSpaceAI\\assets\\visual_validation\\pexels-11018247.jpg",
+      "source": {
+        "id": "pexels-11018247",
+        "title": "Empty Spacious Room",
+        "photographer": "Curtis Adams",
+        "page": "https://www.pexels.com/photo/empty-spacious-room-11018247/",
+        "image": "https://images.pexels.com/photos/11018247/pexels-photo-11018247.jpeg?cs=srgb&dl=pexels-curtis-adams-1694007-11018247.jpg&fm=jpg",
+        "file": "F:\\ReSpaceAI\\assets\\visual_validation\\pexels-11018247.jpg",
+        "license_name": "Pexels License",
+        "license_page": "https://www.pexels.com/license/",
+        "downloaded_at": "2026-11-24T18:55:12+00:00",
+        "content_type": "image/jpeg",
+        "image_size": [
+          4000,
+          2668
+        ],
+        "bytes": 531612,
+        "sha256": "8300e49c23705d9de5f8da3026cc313521452578b9a63e5a055abb5c3a5d616a"
+      },
+      "analysis_inputs": {
+        "room_dimensions_m": [
+          5.0,
+          4.0
+        ],
+        "measurement_provenance": "Assumed test values used only to exercise calibration; not measured from the photograph."
+      },
+      "evidence": {
+        "segmentation": "actual local SegFormer B0 + relative-depth-assisted calibration pipeline",
+        "status": "Calibration unavailable",
+        "floor_coverage_percent": 24.93,
+        "boundary_support": [
+          1.0,
+          1.0,
+          0.562,
+          1.0
+        ],
+        "corners_at_image_frame": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "reason": "One or more proposed boundaries are not supported by the segmented floor region."
+      },
+      "result": "rejected: no accepted four-corner calibration",
+      "calibration_overlay": "F:\\ReSpaceAI\\assets\\visual_validation\\results\\calibration-overlay-pexels-11018247.jpg"
+    },
+    {
+      "file": "F:\\ReSpaceAI\\assets\\visual_validation\\pexels-7031599.jpg",
+      "source": {
+        "id": "pexels-7031599",
+        "title": "Empty Room of Modern Apartment",
+        "photographer": "Max Vakhtbovych",
+        "page": "https://www.pexels.com/photo/empty-room-of-modern-apartment-7031599/",
+        "image": "https://images.pexels.com/photos/7031599/pexels-photo-7031599.jpeg?cs=srgb&dl=pexels-artbovich-7031599.jpg&fm=jpg",
+        "file": "F:\\ReSpaceAI\\assets\\visual_validation\\pexels-7031599.jpg",
+        "license_name": "Pexels License",
+        "license_page": "https://www.pexels.com/license/",
+        "downloaded_at": "2026-11-24T18:55:17+00:00",
+        "content_type": "image/jpeg",
+        "image_size": [
+          7360,
+          4912
+        ],
+        "bytes": 1339454,
+        "sha256": "dc4bf8b805b28cf823ac35b6e929bd4395e6c87223c006073999f3995f3ffb67"
+      },
+      "analysis_inputs": {
+        "room_dimensions_m": [
+          5.0,
+          4.0
+        ],
+        "measurement_provenance": "Assumed test values used only to exercise calibration; not measured from the photograph."
+      },
+      "evidence": {
+        "segmentation": "actual local SegFormer B0 + relative-depth-assisted calibration pipeline",
+        "status": "Calibration unavailable",
+        "floor_coverage_percent": 23.6,
+        "boundary_support": [
+          1.0,
+          1.0,
+          0.925,
+          1.0
+        ],
+        "corners_at_image_frame": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "reason": "The visible floor is cropped by the photograph; the missing room corners cannot be inferred from this image."
+      },
+      "result": "rejected: no accepted four-corner calibration",
+      "calibration_overlay": "F:\\ReSpaceAI\\assets\\visual_validation\\results\\calibration-overlay-pexels-7031599.jpg"
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "prepared_at_utc": "2026-11-24T15:04:40.606375+00:00",
+  "storage": {
+    "workspace": "F:\\ReSpaceAI",
+    "demo_assets": "F:\\ReSpaceAI\\assets\\demo",
+    "room_image": "F:\\ReSpaceAI\\assets\\rooms\\2078df19-b9b4-50c9-8dec-f100e6329e69\\demo-room.jpg",
+    "database": "F:\\ReSpaceAI\\storage\\database\\respace.sqlite3"
+  },
+  "project": {
+    "id": "2078df19-b9b4-50c9-8dec-f100e6329e69",
+    "name": "Scandinavian Living Room · Demo",
+    "type": "Living room",
+    "dimensions_m": {
+      "length": 5.6,
+      "width": 4.8,
+      "ceiling_height": 2.7
+    },
+    "openings": [
+      {
+        "kind": "door",
+        "wall": "south",
+        "offset": 0.35,
+        "width": 0.9,
+        "swing": "in",
+        "keepout": 0.85
+      },
+      {
+        "kind": "window",
+        "wall": "north",
+        "offset": 1.8,
+        "width": 1.8,
+        "swing": "fixed",
+        "keepout": 0.15
+      }
+    ],
+    "furniture_count": 5
+  },
+  "library": {
+    "item_count": 25,
+    "demo_item_count": 25,
+    "categories": [
+      "Armchair",
+      "Bed",
+      "Bedside table",
+      "Bookshelf",
+      "Cabinet",
+      "Coffee table",
+      "Desk",
+      "Dining chair",
+      "Dining table",
+      "Floor lamp",
+      "Office chair",
+      "Side table",
+      "Sofa",
+      "TV unit",
+      "Wardrobe"
+    ],
+    "photo_count": 25,
+    "image_checks": [
+      {
+        "id": "a7ece0a3-3f23-51f5-b9c6-a8d10e973b30",
+        "name": "Amsterdam Dining Chair",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "74e376ba-c89a-512b-87b5-4e951819f22c",
+        "name": "Breuer B35 Lounge Chair",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "a1274b88-322a-53ca-abbc-bccc56fa9e96",
+        "name": "Bürostuhl Office Chair",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "436fad48-7906-5fdf-a7ad-ee2b29a5e959",
+        "name": "Casa Loma Bedside Table",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "e77a8b38-fc23-573f-97ce-703e988395ea",
+        "name": "Davanzati Bed · carved wood",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "3bfbc09d-d6bd-5412-ae48-e581b4cc7732",
+        "name": "Display Cabinet · glazed",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "06043e8c-961d-5d93-bc91-7f58ff7acf6c",
+        "name": "Iron Bed · full size",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "ba96fa7a-ca61-54c9-a20e-8aadc18c1ea9",
+        "name": "Mesh Ergonomic Task Chair",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "87a96956-2508-51be-a614-9029d80ff009",
+        "name": "Molded Plywood Coffee Table",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "7f62162f-e865-55b8-82a5-07c0b2a20027",
+        "name": "Noma Camel Velvet Sofa",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "dcef1a13-dc4a-592b-a0cf-be35d8769aa4",
+        "name": "Oak Lift-Top Coffee Table",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "7325a94c-9812-59d7-b9c7-508f0bc3607e",
+        "name": "Occasional Side Table",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "f89e426e-3539-579c-8e21-4acd5e82ffcd",
+        "name": "Parlor Sofa · carved walnut",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "7a028bd2-4454-55db-a415-0fdaec431d06",
+        "name": "Rococo Armchair · upholstered",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "484df921-9b04-559a-94f4-5ce4c6cc9ceb",
+        "name": "SAAM Bookcase",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "6ae4ce7b-5f41-599a-9119-c43f86485c8f",
+        "name": "Sculptural Floor Lamp",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "257067d8-72c0-56d5-a443-538c752fcbaa",
+        "name": "Studio Sofa · tailored upholstery",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "6435b2c6-8996-55fc-9ac0-a1fd8bf0d5e2",
+        "name": "Tiffany Armchair · carved frame",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "0de9a128-70d2-544b-a96a-47ca669e8002",
+        "name": "Tripod Floor Lamp",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "29e86002-1c92-5787-b5ed-fd0eccd05715",
+        "name": "TV Media Console",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "ebe5d267-0037-5fdb-86ed-fc7d7e791dc4",
+        "name": "Walnut Writing Desk",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "218a9bcc-ecb9-5d51-97cf-49aa3efcd286",
+        "name": "Wardrobe · paneled doors",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "cebe2f04-e7cb-57f9-9893-21361e78766e",
+        "name": "White Zara Dining Table",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "bccdfda7-a123-5233-98bd-340e5214ac0a",
+        "name": "Workshop Coffee Table · castors",
+        "local_on_f": true,
+        "decodes": true
+      },
+      {
+        "id": "07c2be86-bce7-5917-8938-c06c32b3cd86",
+        "name": "Writing Desk · single pedestal",
+        "local_on_f": true,
+        "decodes": true
+      }
+    ]
+  },
+  "furniture_foregrounds": [
+    {
+      "id": "6c2ee50c-0cc7-44ed-8f64-55ab482fd7b8",
+      "name": "Noma Camel Velvet Sofa",
+      "cutout_ready": true
+    },
+    {
+      "id": "24c0ecae-b405-446b-bd14-affdea86c469",
+      "name": "Breuer B35 Lounge Chair",
+      "cutout_ready": true
+    },
+    {
+      "id": "a2f80169-6841-4bc1-9243-6216d041e8f2",
+      "name": "Oak Lift-Top Coffee Table",
+      "cutout_ready": true
+    },
+    {
+      "id": "6099f8aa-199e-4880-870f-d1d788c3b7e6",
+      "name": "Occasional Side Table",
+      "cutout_ready": true
+    },
+    {
+      "id": "4a8f1985-dac2-4d9e-a54c-71ef9735eb16",
+      "name": "Sculptural Floor Lamp",
+      "cutout_ready": true
+    }
+  ],
+  "layouts": [
+    {
+      "id": "a9f11885-fd84-4aa9-9404-8bc9eab0c70d",
+      "score": 53.7,
+      "stored_score": 70.1,
+      "placements": 5,
+      "geometry_valid": true,
+      "inventory_matches": true,
+      "valid": true,
+      "errors": []
+    },
+    {
+      "id": "a1584ed5-3ac1-40e2-acb8-3a5963a90a39",
+      "score": 52.4,
+      "stored_score": 70.2,
+      "placements": 5,
+      "geometry_valid": true,
+      "inventory_matches": true,
+      "valid": true,
+      "errors": []
+    },
+    {
+      "id": "f0d8bc18-49f8-4ebc-9433-75f148523d55",
+      "score": 52.1,
+      "stored_score": 70.4,
+      "placements": 5,
+      "geometry_valid": true,
+      "inventory_matches": true,
+      "valid": true,
+      "errors": []
+    },
+    {
+      "id": "1f31a193-23b3-465e-89f7-338a19767c9e",
+      "score": 62.7,
+      "stored_score": 71.5,
+      "placements": 5,
+      "geometry_valid": true,
+      "inventory_matches": true,
+      "valid": true,
+      "errors": []
+    },
+    {
+      "id": "c8f08c78-487a-45be-8e0b-d50fc5df0f87",
+      "score": 63.7,
+      "stored_score": 70.4,
+      "placements": 5,
+      "geometry_valid": true,
+      "inventory_matches": true,
+      "valid": true,
+      "errors": []
+    },
+    {
+      "id": "3b7fc295-65f9-4abd-a843-fdb305c78666",
+      "score": 51.7,
+      "stored_score": 70.7,
+      "placements": 5,
+      "geometry_valid": true,
+      "inventory_matches": true,
+      "valid": true,
+      "errors": []
+    },
+    {
+      "id": "6130c103-ef62-4e76-9992-01a6d8538120",
+      "score": 55.1,
+      "stored_score": 71.0,
+      "placements": 5,
+      "geometry_valid": true,
+      "inventory_matches": true,
+      "valid": true,
+      "errors": []
+    },
+    {
+      "id": "c14ddf99-f03b-4c36-ae23-c7306dfc3e44",
+      "score": 67.1,
+      "stored_score": 71.5,
+      "placements": 5,
+      "geometry_valid": true,
+      "inventory_matches": true,
+      "valid": true,
+      "errors": []
+    }
+  ],
+  "models": {
+    "segmentation": {
+      "state": "inference complete",
+      "device": "cpu",
+      "labels": {
+        "0": "wall",
+        "8": "windowpane",
+        "3": "floor"
+      },
+      "overlay": "F:\\ReSpaceAI\\assets\\masks\\2078df19-b9b4-50c9-8dec-f100e6329e69\\segmentation_overlay.png",
+      "inference_ran": true
+    },
+    "depth": {
+      "state": "inference complete",
+      "map": "F:\\ReSpaceAI\\assets\\masks\\2078df19-b9b4-50c9-8dec-f100e6329e69\\relative_depth.png",
+      "inference_ran": true
+    }
+  },
+  "visual_study": {
+    "state": "not-created",
+    "method": null,
+    "path": null,
+    "quality_note": "No transformed image was created. Calibrate the floor plane for this exact room photograph before creating a visual."
+  },
+  "saved_generations": 4,
+  "workflow_validation": {
+    "idempotent_library_count_first_second_run": [
+      25,
+      25
+    ],
+    "project_persisted": true,
+    "room_photo_decodes": true,
+    "project_furniture": [
+      {
+        "name": "Noma Camel Velvet Sofa",
+        "library_id": "7f62162f-e865-55b8-82a5-07c0b2a20027",
+        "quantity": 1,
+        "photo_exists": true,
+        "cutout_valid": true,
+        "dimensions_m": [
+          2.05,
+          0.88,
+          0.82
+        ]
+      },
+      {
+        "name": "Breuer B35 Lounge Chair",
+        "library_id": "74e376ba-c89a-512b-87b5-4e951819f22c",
+        "quantity": 1,
+        "photo_exists": true,
+        "cutout_valid": true,
+        "dimensions_m": [
+          0.74,
+          0.78,
+          0.82
+        ]
+      },
+      {
+        "name": "Oak Lift-Top Coffee Table",
+        "library_id": "dcef1a13-dc4a-592b-a0cf-be35d8769aa4",
+        "quantity": 1,
+        "photo_exists": true,
+        "cutout_valid": true,
+        "dimensions_m": [
+          1.1,
+          0.62,
+          0.42
+        ]
+      },
+      {
+        "name": "Occasional Side Table",
+        "library_id": "7325a94c-9812-59d7-b9c7-508f0bc3607e",
+        "quantity": 1,
+        "photo_exists": true,
+        "cutout_valid": true,
+        "dimensions_m": [
+          0.54,
+          0.5,
+          0.58
+        ]
+      },
+      {
+        "name": "Sculptural Floor Lamp",
+        "library_id": "6ae4ce7b-5f41-599a-9119-c43f86485c8f",
+        "quantity": 1,
+        "photo_exists": true,
+        "cutout_valid": true,
+        "dimensions_m": [
+          0.36,
+          0.36,
+          1.68
+        ]
+      }
+    ],
+    "layouts": [
+      {
+        "id": "250b343b-6a61-4eee-ac8f-822098d89759",
+        "score": 69.3,
+        "stored_score": 69.3,
+        "placements": 5,
+        "valid": true
+      },
+      {
+        "id": "cafdc431-989d-45d0-8764-5305eeb5395f",
+        "score": 68.2,
+        "stored_score": 68.2,
+        "placements": 5,
+        "valid": true
+      },
+      {
+        "id": "a2f19608-c0df-4f2d-8b30-3c90a3d4c94d",
+        "score": 67.2,
+        "stored_score": 67.2,
+        "placements": 5,
+        "valid": true
+      },
+      {
+        "id": "4a23ff63-6bcb-4863-9a27-46239e0ab6a7",
+        "score": 67.0,
+        "stored_score": 67.0,
+        "placements": 5,
+        "valid": true
+      },
+      {
+        "id": "dd9cd86c-bc46-4418-80f9-bd102e4aa3ec",
+        "score": 66.8,
+        "stored_score": 66.8,
+        "placements": 5,
+        "valid": true
+      },
+      {
+        "id": "7c3557a3-5fdd-4e88-b301-b7130d43de6d",
+        "score": 63.7,
+        "stored_score": 63.7,
+        "placements": 5,
+        "valid": true
+      },
+      {
+        "id": "900d9e17-729c-4236-b0f0-b0fb9ab98965",
+        "score": 64.6,
+        "stored_score": 64.6,
+        "placements": 5,
+        "valid": true
+      },
+      {
+        "id": "7800beb7-22ac-4744-b9bb-2a97286fd4da",
+        "score": 65.0,
+        "stored_score": 65.0,
+        "placements": 5,
+        "valid": true
+      },
+      {
+        "id": "f53317ff-e483-4969-a778-00cb404ea41d",
+        "score": 67.1,
+        "stored_score": 67.1,
+        "placements": 5,
+        "valid": true
+      }
+    ],
+    "all_layouts_geometrically_valid": true,
+    "unique_layout_count": 9,
+    "selected_layout_id": "f53317ff-e483-4969-a778-00cb404ea41d",
+    "selected_layout_visual": null,
+    "visual_transformation_state": "not generated · Calibrate the floor plane for this exact room photograph before creating a visual.",
+    "automatic_floor_calibration": {
+      "status": "Calibration unavailable",
+      "reason": "The visible floor is cropped by the photograph; the missing room corners cannot be inferred from this image.",
+      "confidence_evidence": {
+        "floor_pixel_coverage": 0.2537,
+        "dominant_region_coverage": 0.2469,
+        "boundary_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "corners_at_image_frame": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "polygon_area_fraction": 0.2143,
+        "reason": "The visible floor is cropped by the photograph; the missing room corners cannot be inferred from this image."
+      },
+      "relative_depth_evidence": {
+        "available": true,
+        "floor_wall_separation": 0.2314,
+        "interpretation": "relative contrast only; not metric depth"
+      },
+      "source_sha256": "0452db4758061ee2add7a0fa82e3862587c22ce9102df99fcc5672fd8f843bdb",
+      "image_size": [
+        960,
+        720
+      ],
+      "room_dimensions_m": [
+        5.6,
+        4.8
+      ]
+    },
+    "historical_uncalibrated_outputs_excluded": 0,
+    "project_removal_preserves_global_library_image": true,
+    "preexisting_projects_preserved": true,
+    "library_count_before_demo_seed": 25
+  }
+}
