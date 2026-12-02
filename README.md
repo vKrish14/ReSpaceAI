@@ -4,6 +4,17 @@ A local interior design studio for room projects, measured furniture inventories
 
 <img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/049fedad-23ce-457d-ae2a-6ee38a26512c" />
 
+<img width="1856" height="766" alt="image" src="https://github.com/user-attachments/assets/1b8abdb0-0351-4590-b6e2-60a81ca985e5" />
+
+Segmentation:
+
+<img width="1917" height="622" alt="image" src="https://github.com/user-attachments/assets/5b875093-b35b-4380-a4b3-e12b84aba0d0" />
+
+Depth Estimation:
+
+<img width="921" height="726" alt="image" src="https://github.com/user-attachments/assets/2d0172f6-e6a4-4b6b-beb0-d21de94c55e9" />
+
+
 ## Run on Windows
 
 From PowerShell:
