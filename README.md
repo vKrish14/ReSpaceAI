@@ -1,6 +1,8 @@
 # ReSpaceAI
 
-A local interior design studio for room projects, measured furniture inventories, checked 2D layouts, and locally stored visual studies.
+ReSpaceAI is an AI-powered interior design platform that transforms room photographs into redesigned, personalized interiors using generative AI.
+It combines computer vision, intelligent layout optimization and image generation to understand spaces and create cohesive design concepts.
+Users can explore furniture, customize interior styles, and generate, compare and save room transformations through one integrated application.
 
 <img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/049fedad-23ce-457d-ae2a-6ee38a26512c" />
 
