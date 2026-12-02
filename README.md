@@ -2,9 +2,7 @@
 
 A local interior design studio for room projects, measured furniture inventories, checked 2D layouts, and locally stored visual studies.
 
-## Current machine status
-
-The verified machine has a 4 GB RTX 3050 Ti, but its installed PyTorch is CPU-only. Local SegFormer B0, MiDaS/DPT-Hybrid, U2Net and SD 1.5 FP16 weights are installed on F:. Photo-based room redesign now runs independently of floor calibration and cutout compositing. On the seeded demo, local SD 1.5 produced a 960 × 720 redesign in about two minutes on CPU; quality varies, and this checkpoint is not yet a production-quality image service. A separate high-quality image reference generated from the demo photo is in `assets\generated\2078df19-b9b4-50c9-8dec-f100e6329e69\room-design-imagegen-quality-reference.png`; it was made with Codex ImageGen and is not served by the app's local model. The app does not download models at startup. See `documentation\ROOM_GENERATION.md` for evidence and limitations.
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/049fedad-23ce-457d-ae2a-6ee38a26512c" />
 
 ## Run on Windows
 
